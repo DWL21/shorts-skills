@@ -3,6 +3,11 @@
 세로 쇼츠 채널 두 개를 Claude Code·Codex로 운영할 때 쓰는 에이전트 지침과 스킬 모음입니다.
 영상·코드·지표는 들어 있지 않고, 설정 문서만 있습니다.
 
+## 채널
+
+- 삐빅랩: https://www.youtube.com/@bbibiklab
+- 이번 역은: https://www.youtube.com/@ibeonyeok
+
 | 파일 | 내용 |
 |---|---|
 | `AGENTS.md`, `CLAUDE.md` | 삐빅랩 채널 운영 규칙 (소재 검증, 반복 콘텐츠 주의, 지표 기반 개선, 업로드 규칙) |
