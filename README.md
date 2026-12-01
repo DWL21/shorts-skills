@@ -1,4 +1,4 @@
-# bbibik-agent-config
+# shorts-skills
 
 세로 쇼츠 채널 두 개를 Claude Code·Codex로 운영할 때 쓰는 에이전트 지침과 스킬 모음입니다.
 영상·코드·지표는 들어 있지 않고, 설정 문서만 있습니다.
